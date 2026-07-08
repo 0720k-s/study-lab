@@ -4,7 +4,7 @@
 
 「答えを渡すAI」はもう十分ある。ここに置いたのは、**人が自分で動き出す**ように設計した小さな学習ツール群です。ログイン不要・DB不要で、開いた瞬間に触れます。
 
-**🔗 デモ:** _（Vercelデプロイ後にURLを貼る）_
+**🔗 デモ（ログイン不要・即体験）:** https://study-lab-jade.vercel.app/
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
