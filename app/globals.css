@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ink-950 text-slate-200 antialiased;
+  background-image:
+    radial-gradient(60rem 60rem at 80% -10%, rgba(124, 108, 255, 0.14), transparent 60%),
+    radial-gradient(50rem 50rem at 0% 20%, rgba(198, 255, 94, 0.06), transparent 55%);
+  background-attachment: fixed;
+}
+
+/* うっすらグリッド背景 */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent;
+  background-image: linear-gradient(120deg, #fff 20%, #a99bff 70%, #c6ff5e 120%);
+}
+
+/* シンプルなスクロールバー */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #2a2f45; border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* タイピングドット */
+.typing-dot {
+  @apply inline-block h-1.5 w-1.5 rounded-full bg-accent-soft;
+  animation: pulse-slow 1.2s ease-in-out infinite;
+}
